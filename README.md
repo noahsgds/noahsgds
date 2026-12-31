@@ -21,10 +21,13 @@ const noah = {
   role:       "HR Tech Ops & Automation Ops @ ALAN",
   ecole:      "MSc Business Analytics @ Eugenia School · Major de promo 🏆",
   aLaCroisee: ["RH", "tech", "automatisation"],
-  focus:      ["HR Tech", "Automatisation des process", "Agents IA"],
+  missions: {
+    knowledgeManagement: "Refonte de la politique de sécurité du Google Drive",
+    feedbackRadar:       "Outils internes pour améliorer la qualité et la quantité du feedback",
+    enablement:          "Formation des équipes d'Alan pour développer leurs compétences en IA",
+  },
   avant:      "Data Analyst — Growth Customer United @ DECATHLON",
   hackathons: "8 menés en tant que Chef de Projet — 5 victoires",
-  ensuite:    "Créer ma startup ou devenir freelance ✈️ en faisant le tour du monde",
   parleMoiDe: ["automatisation", "agents IA", "Python", "SQL"],
 };
 ```
