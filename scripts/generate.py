@@ -12,6 +12,7 @@ import math
 import os
 import sys
 import urllib.request
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -231,7 +232,7 @@ def header():
     body.append(
         f'<text x="12" y="{H - 9}" font-family="{MONO}" font-size="11" fill="{TEXT}">⎇ main ✓</text>'
         f'<text x="106" y="{H - 9}" font-family="{MONO}" font-size="11" fill="{TEXT_2}">'
-        f"● HR Tech & Automation Ops @ Alan   ◆ Eugenia School   ✉ {e(P.EMAIL)}</text>"
+        f"● HR Tech &amp; Automation Ops @ Alan   ◆ Eugenia School   ✉ {e(P.EMAIL)}</text>"
         f'<text x="{W - 14}" y="{H - 9}" text-anchor="end" font-family="{MONO}" font-size="11" '
         f'fill="{TEXT_2}">UTF-8  TypeScript  Nord</text>'
     )
@@ -589,6 +590,7 @@ def stats_card(s):
 
 # --------------------------------------------------------------------------- main
 def write(path, content):
+    ET.fromstring(content)  # échoue si le SVG est mal formé (ex. « & » non échappé)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(content, encoding="utf-8")
     print("écrit", path.relative_to(ROOT))
