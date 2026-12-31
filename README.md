@@ -11,7 +11,7 @@
   <a href="#contact"><img src="https://img.shields.io/badge/contact.css-2E3440?style=for-the-badge&logo=css&logoColor=B48EAD" alt="contact" /></a>
 </p>
 
-<img src="assets/highlights.svg" width="100%" alt="3 missions chez Alan · 8 hackathons IA · 5 victoires · major de promo · +500K€ générés" />
+<img src="assets/highlights.svg" width="100%" alt="8 hackathons IA · 5 victoires · major de promo · +500K€ générés" />
 
 <a name="about"></a>
 
@@ -22,7 +22,7 @@ const noah = {
   role:       "HR Tech Ops & Automation Ops @ ALAN",
   ecole:      "MSc Business Analytics @ Eugenia School · Major de promo 🏆",
   aLaCroisee: ["RH", "tech", "automatisation"],
-  missions:   ["Knowledge Management", "Feedback Radar", "Enablement IA"],
+  mission:    ["Former les équipes à l'IA", "Outiller les équipes support"],
   avant:      "Data Analyst — Growth Customer United @ DECATHLON",
   hackathons: "8 menés en tant que Chef de Projet — 5 victoires",
   parleMoiDe: ["automatisation", "agents IA", "Python", "SQL"],
@@ -51,9 +51,14 @@ const noah = {
 
 <a name="alan"></a>
 
-## 🩵 alan.ts — Mes missions actuelles
+## 🩵 alan.ts — Ma mission
 
-<img src="assets/missions.svg" width="100%" alt="Knowledge Management : refonte de la politique de sécurité du Google Drive · Feedback Radar : outils internes pour améliorer la qualité et la quantité du feedback · Enablement : formation des équipes d'Alan à l'IA" />
+<img src="assets/missions.svg" width="100%" alt="Former les équipes d'Alan à l'IA · Aider toutes les équipes support à développer leurs outils et leurs automatisations" />
+
+**🔭 En ce moment, je travaille sur :**
+
+- 📚 **Knowledge Management** : refonte de la politique de sécurité du Google Drive
+- 📡 **Feedback Radar** : des outils internes pour améliorer la qualité et la quantité du feedback
 
 <a name="experience"></a>
 

@@ -365,8 +365,8 @@ def missions():
     body = [
         window_chrome(W, H, "alan.ts"),
         f'<text x="24" y="60" font-family="{MONO}" font-size="13" fill="{MUTED}">'
-        f'<tspan fill="{PURPLE}">const</tspan> <tspan fill="{TEXT_2}">missions</tspan>: '
-        f'<tspan fill="{YELLOW}">Mission</tspan>[] = await alan.now()</text>',
+        f'<tspan fill="{PURPLE}">const</tspan> <tspan fill="{TEXT_2}">mission</tspan>: '
+        f'<tspan fill="{YELLOW}">Alan</tspan> = {{ ia: true, automatisation: true }}</text>',
     ]
     for i, m in enumerate(P.MISSIONS):
         y, c = 76 + i * row, m["color"]
@@ -380,7 +380,7 @@ def missions():
         for k, line in enumerate(wrap(m["desc"], 16, W - 150)[:2]):
             body.append(f'<text x="100" y="{y + 58 + k * 22}" font-family="{SANS}" font-size="16" '
                         f'fill="{TEXT_2}">{e(line)}</text>')
-    return svg(W, H, "".join(body), "Mes missions chez Alan")
+    return svg(W, H, "".join(body), "Ma mission chez Alan")
 
 
 # --------------------------------------------------------------------------- expérience

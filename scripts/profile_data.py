@@ -13,24 +13,22 @@ EMAIL = "noah47300@gmail.com"
 ROLES = [
     "HR Tech Ops @ Alan",
     "Automation Ops @ Alan",
-    "Knowledge Management",
     "Enablement IA",
+    "Outils & automatisations",
 ]
 
-TAGLINE = "Knowledge Management · Feedback Radar · Enablement IA"
+TAGLINE = "Former les équipes à l'IA · Outiller les équipes support"
 
+# Mission globale (stable). Les projets du moment, eux, sont en texte dans README.md.
 MISSIONS = [
-    {"icon": "📚", "title": "Knowledge Management", "color": "#88C0D0",
-     "desc": "Refonte de la politique de sécurité du Google Drive."},
-    {"icon": "📡", "title": "Feedback Radar", "color": "#EBCB8B",
-     "desc": "Développement d'outils internes pour améliorer la qualité et la quantité du feedback."},
-    {"icon": "🎓", "title": "Enablement", "color": "#A3BE8C",
-     "desc": "Formation des équipes d'Alan pour développer leurs compétences en IA en interne."},
+    {"icon": "🎓", "title": "Former les équipes à l'IA", "color": "#A3BE8C",
+     "desc": "Développer les compétences en IA des équipes d'Alan, en interne."},
+    {"icon": "⚙️", "title": "Outiller les équipes support", "color": "#88C0D0",
+     "desc": "Aider toutes les équipes support à développer leurs outils et leurs automatisations."},
 ]
 
 HIGHLIGHTS = [
     # (valeur, libellé, couleur)
-    ("3", "missions chez Alan", "#8FBCBB"),
     ("8", "hackathons IA", "#88C0D0"),
     ("5", "victoires 1ère place", "#EBCB8B"),
     ("#1", "major de promo", "#A3BE8C"),
@@ -145,8 +143,8 @@ EXPERIENCES = [
         "period": "Poste actuel",
         "current": True,
         "color": "#8FBCBB",
-        "line": "Knowledge Management (sécurité Google Drive) · Feedback Radar (outils internes) · formation des équipes à l'IA",
-        "tags": ["Knowledge Management", "Outils internes", "Enablement IA"],
+        "line": "Formation des équipes à l'IA · développement d'outils et d'automatisations avec les équipes support",
+        "tags": ["Enablement IA", "Outils internes", "Automatisation"],
     },
     {
         "title": "Data Analyst — Growth Customer United",
