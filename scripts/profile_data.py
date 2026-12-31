@@ -13,17 +13,28 @@ EMAIL = "noah47300@gmail.com"
 ROLES = [
     "HR Tech Ops @ Alan",
     "Automation Ops @ Alan",
-    "Chef de Projet IA",
-    "5x vainqueur de hackathon",
+    "Knowledge Management",
+    "Enablement IA",
+]
+
+TAGLINE = "Knowledge Management · Feedback Radar · Enablement IA"
+
+MISSIONS = [
+    {"icon": "📚", "title": "Knowledge Management", "color": "#88C0D0",
+     "desc": "Refonte de la politique de sécurité du Google Drive."},
+    {"icon": "📡", "title": "Feedback Radar", "color": "#EBCB8B",
+     "desc": "Développement d'outils internes pour améliorer la qualité et la quantité du feedback."},
+    {"icon": "🎓", "title": "Enablement", "color": "#A3BE8C",
+     "desc": "Formation des équipes d'Alan pour développer leurs compétences en IA en interne."},
 ]
 
 HIGHLIGHTS = [
     # (valeur, libellé, couleur)
+    ("3", "missions chez Alan", "#8FBCBB"),
     ("8", "hackathons IA", "#88C0D0"),
     ("5", "victoires 1ère place", "#EBCB8B"),
     ("#1", "major de promo", "#A3BE8C"),
     ("+500K€", "générés en campagnes", "#B48EAD"),
-    ("14", "pays · Next Best Sport", "#BF616A"),
 ]
 
 # rank: 1, 2 ou 3 — cover: dégradé repris du site
@@ -190,6 +201,7 @@ EXPERIENCES = [
 ]
 
 SKILLS = [
+    ("AUTOMATION & TOOLS", [("Notion", 85), ("Make", 72), ("Git", 70), ("n8n", 68)]),
     ("LANGUAGES", [("Python", 80), ("SQL", 85), ("JavaScript", 65), ("TypeScript", 60)]),
     ("DATA & ANALYTICS", [("Excel", 90), ("Power BI", 80), ("Databricks", 75), ("Dataiku", 74),
                           ("Google Analytics", 72), ("Tableau", 70)]),
@@ -197,6 +209,5 @@ SKILLS = [
                           ("ML Algorithms", 65), ("scikit-learn", 62)]),
     ("BUSINESS & MARKETING", [("Business Dev.", 85), ("Marketing Digital", 80),
                               ("CRM / KPIs", 78), ("Growth Hacking", 72)]),
-    ("AUTOMATION & TOOLS", [("Notion", 85), ("Make", 72), ("Git", 70), ("n8n", 68)]),
     ("FRONTEND", [("React", 65), ("TypeScript", 60), ("Vite", 58)]),
 ]

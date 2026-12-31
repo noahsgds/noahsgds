@@ -4,13 +4,14 @@
 
 <p align="center">
   <a href="#about"><img src="https://img.shields.io/badge/about.html-2E3440?style=for-the-badge&logo=html5&logoColor=D08770" alt="about" /></a>
-  <a href="#projects"><img src="https://img.shields.io/badge/projects.js-2E3440?style=for-the-badge&logo=javascript&logoColor=EBCB8B" alt="projects" /></a>
+  <a href="#alan"><img src="https://img.shields.io/badge/alan.ts-2E3440?style=for-the-badge&logo=typescript&logoColor=8FBCBB" alt="alan" /></a>
   <a href="#experience"><img src="https://img.shields.io/badge/experience.ts-2E3440?style=for-the-badge&logo=typescript&logoColor=81A1C1" alt="experience" /></a>
   <a href="#skills"><img src="https://img.shields.io/badge/skills.json-2E3440?style=for-the-badge&logo=json&logoColor=A3BE8C" alt="skills" /></a>
+  <a href="#projects"><img src="https://img.shields.io/badge/projects.js-2E3440?style=for-the-badge&logo=javascript&logoColor=EBCB8B" alt="projects" /></a>
   <a href="#contact"><img src="https://img.shields.io/badge/contact.css-2E3440?style=for-the-badge&logo=css&logoColor=B48EAD" alt="contact" /></a>
 </p>
 
-<img src="assets/highlights.svg" width="100%" alt="8 hackathons IA · 5 victoires · major de promo · +500K€ générés · 14 pays" />
+<img src="assets/highlights.svg" width="100%" alt="3 missions chez Alan · 8 hackathons IA · 5 victoires · major de promo · +500K€ générés" />
 
 <a name="about"></a>
 
@@ -21,11 +22,7 @@ const noah = {
   role:       "HR Tech Ops & Automation Ops @ ALAN",
   ecole:      "MSc Business Analytics @ Eugenia School · Major de promo 🏆",
   aLaCroisee: ["RH", "tech", "automatisation"],
-  missions: {
-    knowledgeManagement: "Refonte de la politique de sécurité du Google Drive",
-    feedbackRadar:       "Outils internes pour améliorer la qualité et la quantité du feedback",
-    enablement:          "Formation des équipes d'Alan pour développer leurs compétences en IA",
-  },
+  missions:   ["Knowledge Management", "Feedback Radar", "Enablement IA"],
   avant:      "Data Analyst — Growth Customer United @ DECATHLON",
   hackathons: "8 menés en tant que Chef de Projet — 5 victoires",
   parleMoiDe: ["automatisation", "agents IA", "Python", "SQL"],
@@ -52,51 +49,11 @@ const noah = {
 
 </details>
 
-<a name="projects"></a>
+<a name="alan"></a>
 
-## 🏆 projects.js — Hackathons IA
+## 🩵 alan.ts — Mes missions actuelles
 
-<img src="assets/trophies.svg" width="100%" alt="Palmarès : 5 victoires, 1 deuxième place, 2 troisièmes places" />
-
-<table>
-  <tr>
-    <td width="50%"><a href="https://www.noahsegonds.fr/"><img src="assets/hackathons/01.svg" width="100%" alt="Hackathon Match Group — 3ème place" /></a></td>
-    <td width="50%"><a href="https://www.noahsegonds.fr/"><img src="assets/hackathons/02.svg" width="100%" alt="Dust Customer Hackathon Signal — 3ème place" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/noahsgds/mirakl"><img src="assets/hackathons/03.svg" width="100%" alt="Hackathon Mirakl x OpenAI — 1ère place" /></a></td>
-    <td width="50%"><a href="https://payfit-pied.vercel.app/"><img src="assets/hackathons/04.svg" width="100%" alt="Hackathon PayFit x Dust x Lovable — 1ère place" /></a></td>
-  </tr>
-</table>
-
-<details>
-  <summary><b>🔓 Voir les 4 autres hackathons</b></summary>
-  <br/>
-<table>
-  <tr>
-    <td width="50%"><a href="https://michimichi.lovable.app/"><img src="assets/hackathons/05.svg" width="100%" alt="MichiMichi — 2ème place" /></a></td>
-    <td width="50%"><a href="https://www.loom.com/share/6ddc6ae5dc204aa585975148c1657361"><img src="assets/hackathons/06.svg" width="100%" alt="Aura Agency — 1ère place" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/noahsgds/green-challenge-hub"><img src="assets/hackathons/07.svg" width="100%" alt="Hackathon Go Fusion — 1ère place" /></a></td>
-    <td width="50%"><a href="https://www.noahsegonds.fr/"><img src="assets/hackathons/08.svg" width="100%" alt="Hackathon des 3M Malt x Make x Mistral — 1ère place" /></a></td>
-  </tr>
-</table>
-</details>
-
-<details>
-  <summary><b>🛠️ Side projects sur GitHub</b></summary>
-  <br/>
-
-| Projet | Ce que ça fait | Stack |
-|---|---|---|
-| 🔎 [VectorLens](https://github.com/noahsgds/journaux) | Plateforme RAG : recherche sémantique dans des archives de journaux, réponses IA sourcées | Next.js · Supabase pgvector · Claude |
-| 📚 [Books Scraper](https://github.com/noahsgds/book_scrapping) | Pipeline de scraping automatisé, export CSV, monitoring Discord, planifié chaque nuit | Python · Docker · cron |
-| 🎮 [LoL Mate Comparator](https://github.com/noahsgds/lol_stats) | Compare les stats de joueurs League of Legends via l'API Riot | Node.js · Vite |
-| 🌴 [Jungle Gather Game](https://github.com/noahsgds/WelcomeToTheJungle) | Jeu d'onboarding pour Welcome to the Jungle avec chatbot Dust | React · TypeScript |
-| 🍳 [Scraping Marmiton](https://github.com/noahsgds/scraping-marmiton) | Mon premier projet Python : recettes filtrables par ingrédients | Python · HTML |
-
-</details>
+<img src="assets/missions.svg" width="100%" alt="Knowledge Management : refonte de la politique de sécurité du Google Drive · Feedback Radar : outils internes pour améliorer la qualité et la quantité du feedback · Enablement : formation des équipes d'Alan à l'IA" />
 
 <a name="experience"></a>
 
@@ -122,6 +79,52 @@ const noah = {
   <img src="https://img.shields.io/badge/Power_BI-2E3440?style=flat-square&logo=powerbi&logoColor=EBCB8B" alt="Power BI" />
   <img src="https://img.shields.io/badge/Supabase-2E3440?style=flat-square&logo=supabase&logoColor=A3BE8C" alt="Supabase" />
 </p>
+
+<a name="projects"></a>
+
+## 🏆 projects.js — Hackathons IA
+
+<img src="assets/trophies.svg" width="100%" alt="Palmarès : 5 victoires, 1 deuxième place, 2 troisièmes places" />
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/noahsgds/mirakl"><img src="assets/hackathons/03.svg" width="100%" alt="Hackathon Mirakl x OpenAI — 1ère place" /></a></td>
+    <td width="50%"><a href="https://payfit-pied.vercel.app/"><img src="assets/hackathons/04.svg" width="100%" alt="Hackathon PayFit x Dust x Lovable — 1ère place" /></a></td>
+  </tr>
+</table>
+
+<details>
+  <summary><b>🔓 Voir les 6 autres hackathons</b></summary>
+  <br/>
+<table>
+  <tr>
+    <td width="50%"><a href="https://www.noahsegonds.fr/"><img src="assets/hackathons/01.svg" width="100%" alt="Hackathon Match Group — 3ème place" /></a></td>
+    <td width="50%"><a href="https://www.noahsegonds.fr/"><img src="assets/hackathons/02.svg" width="100%" alt="Dust Customer Hackathon Signal — 3ème place" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://michimichi.lovable.app/"><img src="assets/hackathons/05.svg" width="100%" alt="MichiMichi — 2ème place" /></a></td>
+    <td width="50%"><a href="https://www.loom.com/share/6ddc6ae5dc204aa585975148c1657361"><img src="assets/hackathons/06.svg" width="100%" alt="Aura Agency — 1ère place" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/noahsgds/green-challenge-hub"><img src="assets/hackathons/07.svg" width="100%" alt="Hackathon Go Fusion — 1ère place" /></a></td>
+    <td width="50%"><a href="https://www.noahsegonds.fr/"><img src="assets/hackathons/08.svg" width="100%" alt="Hackathon des 3M Malt x Make x Mistral — 1ère place" /></a></td>
+  </tr>
+</table>
+</details>
+
+<details>
+  <summary><b>🛠️ Side projects sur GitHub</b></summary>
+  <br/>
+
+| Projet | Ce que ça fait | Stack |
+|---|---|---|
+| 🔎 [VectorLens](https://github.com/noahsgds/journaux) | Plateforme RAG : recherche sémantique dans des archives de journaux, réponses IA sourcées | Next.js · Supabase pgvector · Claude |
+| 📚 [Books Scraper](https://github.com/noahsgds/book_scrapping) | Pipeline de scraping automatisé, export CSV, monitoring Discord, planifié chaque nuit | Python · Docker · cron |
+| 🎮 [LoL Mate Comparator](https://github.com/noahsgds/lol_stats) | Compare les stats de joueurs League of Legends via l'API Riot | Node.js · Vite |
+| 🌴 [Jungle Gather Game](https://github.com/noahsgds/WelcomeToTheJungle) | Jeu d'onboarding pour Welcome to the Jungle avec chatbot Dust | React · TypeScript |
+| 🍳 [Scraping Marmiton](https://github.com/noahsgds/scraping-marmiton) | Mon premier projet Python : recettes filtrables par ingrédients | Python · HTML |
+
+</details>
 
 ## 📊 github_stats.py
 

@@ -124,8 +124,8 @@ def window_chrome(width, height, filename, tabs=None):
 # --------------------------------------------------------------------------- header
 def header():
     W, H = 880, 330
-    tabs = [("README.md", ACCENT), ("about.html", ORANGE), ("projects.js", YELLOW),
-            ("experience.ts", BLUE), ("skills.json", GREEN)]
+    tabs = [("README.md", ACCENT), ("about.html", ORANGE), ("alan.ts", PURPLE),
+            ("experience.ts", BLUE), ("skills.json", GREEN), ("projects.js", YELLOW)]
     body = [window_chrome(W, H, "README.md", tabs)]
     body.append(
         "<style>"
@@ -174,30 +174,36 @@ def header():
         seg = end - start
         kt = [0, start, start + seg * 0.35, start + seg * 0.85, end, 1]
         kt = sorted(set(round(k, 4) for k in kt))
-        # largeur du masque : 0 -> w (frappe) -> w (pause) -> 0 (effacement)
+        # largeur visible : 0 -> w (frappe) -> w (pause) -> 0 (effacement)
         vals = {0: 0, round(start, 4): 0, round(start + seg * 0.35, 4): w,
                 round(start + seg * 0.85, 4): w, round(end, 4): 0, 1: 0}
-        values = ";".join(f"{vals[k]:.0f}" for k in kt)
         key_times = ";".join(str(k) for k in kt)
+        # Pas de clipPath animé : Safari l'ignore et superpose tous les rôles.
+        # Chaque rôle n'est visible que pendant son tour, sous un cache couleur de fond qui recule.
         body.append(
-            f'<clipPath id="role{i}"><rect x="{x0}" y="{y - 20}" height="28" width="0">'
-            f'<animate attributeName="width" dur="{total}s" repeatCount="indefinite" '
-            f'values="{values}" keyTimes="{key_times}" calcMode="linear"/></rect></clipPath>'
-            f'<text clip-path="url(#role{i})" x="{x0}" y="{y}" font-family="{MONO}" font-size="18" '
-            f'fill="{GREEN}">{e(label)}</text>'
-        )
-        # curseur qui suit la frappe
-        body.append(
-            f'<rect class="cur" x="{x0}" y="{y - 16}" width="9" height="20" fill="{ACCENT}" opacity="0">'
-            f'<animate attributeName="x" dur="{total}s" repeatCount="indefinite" '
-            f'values="{";".join(f"{x0 + vals[k] + 2:.0f}" for k in kt)}" keyTimes="{key_times}"/>'
+            f'<g opacity="{1 if i == 0 else 0}">'
             f'<animate attributeName="opacity" dur="{total}s" repeatCount="indefinite" calcMode="discrete" '
-            f'values="0;1;0" keyTimes="0;{round(start, 4)};{round(end, 4)}"/></rect>'
+            + (f'values="1;0" keyTimes="0;{round(end, 4)}"/>' if i == 0 else
+               f'values="0;1;0" keyTimes="0;{round(start, 4)};{round(end, 4)}"/>' if i < n - 1 else
+               f'values="0;1" keyTimes="0;{round(start, 4)}"/>')
+            + f'<text x="{x0}" y="{y}" font-family="{MONO}" font-size="18" fill="{GREEN}">{e(label)}</text>'
+            f'<rect x="{x0 + w + 12:.0f}" y="{y - 20}" width="0" height="28" fill="{BG}">'
+            f'<animate attributeName="x" dur="{total}s" repeatCount="indefinite" '
+            f'values="{";".join(f"{x0 + vals[k]:.0f}" for k in kt)}" keyTimes="{key_times}"/>'
+            f'<animate attributeName="width" dur="{total}s" repeatCount="indefinite" '
+            f'values="{";".join(f"{w - vals[k] + 12:.0f}" for k in kt)}" keyTimes="{key_times}"/>'
+            f'</rect>'
+        )
+        # curseur qui suit la frappe, masqué avec son groupe hors de son tour
+        body.append(
+            f'<rect class="cur" x="{x0 + (w if i == 0 else 0) + 2:.0f}" y="{y - 16}" width="9" height="20" fill="{ACCENT}">'
+            f'<animate attributeName="x" dur="{total}s" repeatCount="indefinite" '
+            f'values="{";".join(f"{x0 + vals[k] + 2:.0f}" for k in kt)}" keyTimes="{key_times}"/></rect></g>'
         )
 
     body.append(
         f'<text class="r4" x="54" y="276" font-family="{MONO}" font-size="13" fill="{MUTED}">'
-        f"/* MSc Business Analytics @ Eugenia School · Major de promo 🏆 */</text>"
+        f"/* {e(P.TAGLINE)} */</text>"
     )
 
     # décor à droite : orbites de technos
@@ -208,8 +214,8 @@ def header():
         f'<text x="735" y="194" text-anchor="middle" font-family="{MONO}" font-size="26" '
         f'font-weight="700" fill="{ACCENT}">&lt;NS/&gt;</text>'
     )
-    outer = [("Python", "#3776AB"), ("SQL", "#336791"), ("Power BI", "#F2C811"), ("Dust", "#E5E9F0")]
-    inner = [("n8n", "#EA4B71"), ("Make", "#6D00CC"), ("Databricks", "#FF3621")]
+    outer = [("Python", "#3776AB"), ("SQL", "#336791"), ("Claude", "#D97757"), ("Dust", "#E5E9F0")]
+    inner = [("n8n", "#EA4B71"), ("Make", "#6D00CC"), ("Notion", "#E5E9F0")]
     for items, r, dur, direction in ((outer, 88, 28, 1), (inner, 56, 18, -1)):
         sweep = 1 if direction > 0 else 0
         path = (f"M{735 + r},185 A{r},{r} 0 1,{sweep} {735 - r},185 "
@@ -350,6 +356,31 @@ def trophies():
         )
         x += 200
     return svg(W, H, "".join(body), f"Palmarès : {gold} victoires, {silver} deuxième, {bronze} troisièmes")
+
+
+# --------------------------------------------------------------------------- missions actuelles
+def missions():
+    W, row = 880, 94
+    H = 76 + row * len(P.MISSIONS)
+    body = [
+        window_chrome(W, H, "alan.ts"),
+        f'<text x="24" y="60" font-family="{MONO}" font-size="13" fill="{MUTED}">'
+        f'<tspan fill="{PURPLE}">const</tspan> <tspan fill="{TEXT_2}">missions</tspan>: '
+        f'<tspan fill="{YELLOW}">Mission</tspan>[] = await alan.now()</text>',
+    ]
+    for i, m in enumerate(P.MISSIONS):
+        y, c = 76 + i * row, m["color"]
+        body.append(
+            f'<rect x="20" y="{y}" width="{W - 40}" height="{row - 14}" rx="10" fill="{BG_2}" fill-opacity="0.55"/>'
+            f'<rect x="20" y="{y}" width="5" height="{row - 14}" rx="2.5" fill="{c}"/>'
+            f'<text x="44" y="{y + 50}" font-size="30">{m["icon"]}</text>'
+            f'<text x="100" y="{y + 32}" font-family="{SANS}" font-size="20" font-weight="700" '
+            f'fill="{c}">{e(m["title"])}</text>'
+        )
+        for k, line in enumerate(wrap(m["desc"], 16, W - 150)[:2]):
+            body.append(f'<text x="100" y="{y + 58 + k * 22}" font-family="{SANS}" font-size="16" '
+                        f'fill="{TEXT_2}">{e(line)}</text>')
+    return svg(W, H, "".join(body), "Mes missions chez Alan")
 
 
 # --------------------------------------------------------------------------- expérience
@@ -606,6 +637,7 @@ def main():
     assets = ROOT / "assets"
     write(assets / "header.svg", header())
     write(assets / "highlights.svg", highlights())
+    write(assets / "missions.svg", missions())
     write(assets / "trophies.svg", trophies())
     write(assets / "experience.svg", experience())
     write(assets / "skills.svg", skills())
