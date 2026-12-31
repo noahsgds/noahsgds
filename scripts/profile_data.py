@@ -11,8 +11,8 @@ LINKEDIN = "https://www.linkedin.com/in/noah-segonds/"
 EMAIL = "noah47300@gmail.com"
 
 ROLES = [
-    "Data Analyst @ Decathlon",
-    "Business Analyst",
+    "HR Tech Ops @ Alan",
+    "Automation Ops @ Alan",
     "Chef de Projet IA",
     "5x vainqueur de hackathon",
 ]
@@ -128,11 +128,21 @@ HACKATHONS = [
 
 EXPERIENCES = [
     {
+        "title": "HR Tech Ops & Automation Ops",
+        "company": "ALAN",
+        "type": None,
+        "period": "Poste actuel",
+        "current": True,
+        "color": "#8FBCBB",
+        "line": "Outils RH et automatisation des process",
+        "tags": ["HR Tech", "Ops", "Automation"],
+    },
+    {
         "title": "Data Analyst — Growth Customer United",
         "company": "DECATHLON",
         "type": "Alternance",
-        "period": "Août 2024 — Présent",
-        "current": True,
+        "period": "Août 2024 — 2026",
+        "current": False,
         "color": "#BF616A",
         "line": "BP Digital 2035 · Next Best Sport (ML sur Databricks) présenté devant 14 pays · KYC 4 marchés",
         "tags": ["Databricks", "SQL", "Power BI", "ML", "Python"],

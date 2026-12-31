@@ -1,5 +1,5 @@
 <a href="https://www.noahsegonds.fr/">
-  <img src="assets/header.svg" width="100%" alt="Noah Segonds — Data Analyst @ Decathlon, Business Analyst, Chef de Projet IA" />
+  <img src="assets/header.svg" width="100%" alt="Noah Segonds — HR Tech Ops & Automation Ops @ Alan" />
 </a>
 
 <p align="center">
@@ -18,13 +18,14 @@
 
 ```ts
 const noah = {
-  role:       "Data Analyst — Growth Customer United @ DECATHLON (alternance)",
+  role:       "HR Tech Ops & Automation Ops @ ALAN",
   ecole:      "MSc Business Analytics @ Eugenia School · Major de promo 🏆",
-  aLaCroisee: ["data", "business", "tech"],
-  focus:      ["BP Digital 2035 & KYC", "ML pour la recommandation sport", "Automatisation Make & n8n"],
+  aLaCroisee: ["RH", "tech", "automatisation"],
+  focus:      ["HR Tech", "Automatisation des process", "Agents IA"],
+  avant:      "Data Analyst — Growth Customer United @ DECATHLON",
   hackathons: "8 menés en tant que Chef de Projet — 5 victoires",
   ensuite:    "Créer ma startup ou devenir freelance ✈️ en faisant le tour du monde",
-  parleMoiDe: ["Python", "SQL", "Power BI", "agents IA"],
+  parleMoiDe: ["automatisation", "agents IA", "Python", "SQL"],
 };
 ```
 
@@ -98,7 +99,7 @@ const noah = {
 
 ## 💼 experience.ts
 
-<img src="assets/experience.svg" width="100%" alt="Decathlon, Simio, YOC AntiGaspi, Domy, BDE GACORIZON" />
+<img src="assets/experience.svg" width="100%" alt="Alan, Decathlon, Simio, YOC AntiGaspi, Domy, BDE GACORIZON" />
 
 <a name="skills"></a>
 
@@ -140,6 +141,6 @@ const noah = {
 </p>
 
 <p align="center">
-  <code>// open to work, collabs & good conversations</code><br/><br/>
+  <code>// open to collabs & good conversations</code><br/><br/>
   <img src="https://komarev.com/ghpvc/?username=noahsgds&label=visiteurs&color=5E81AC&style=flat-square" alt="visiteurs" />
 </p>

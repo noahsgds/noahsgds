@@ -231,11 +231,11 @@ def header():
     body.append(
         f'<text x="12" y="{H - 9}" font-family="{MONO}" font-size="11" fill="{TEXT}">⎇ main ✓</text>'
         f'<text x="106" y="{H - 9}" font-family="{MONO}" font-size="11" fill="{TEXT_2}">'
-        f"● Data Analyst @ Decathlon   ◆ Eugenia School   ✉ {e(P.EMAIL)}</text>"
+        f"● HR Tech & Automation Ops @ Alan   ◆ Eugenia School   ✉ {e(P.EMAIL)}</text>"
         f'<text x="{W - 14}" y="{H - 9}" text-anchor="end" font-family="{MONO}" font-size="11" '
         f'fill="{TEXT_2}">UTF-8  TypeScript  Nord</text>'
     )
-    return svg(W, H, "".join(body), "Noah Segonds — Data Analyst, Business Analyst, Chef de Projet IA")
+    return svg(W, H, "".join(body), "Noah Segonds — HR Tech Ops & Automation Ops @ Alan")
 
 
 # --------------------------------------------------------------------------- chiffres clés
@@ -383,8 +383,9 @@ def experience():
             f'fill="{exp["color"]}">@ {e(exp["company"])}</text>'
         )
         tw = text_width("@ " + exp["company"], 13) + 76
-        p, _ = pill(tw, y + 42, exp["type"], exp["color"], size=10)
-        body.append(p)
+        if exp["type"]:
+            p, _ = pill(tw, y + 42, exp["type"], exp["color"], size=10)
+            body.append(p)
         body.append(
             f'<text x="66" y="{y + 76}" font-family="{SANS}" font-size="12.5" fill="{TEXT_2}">'
             f'{e(exp["line"])}</text>'
