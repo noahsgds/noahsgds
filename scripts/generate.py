@@ -242,7 +242,7 @@ def header():
         f'<text x="{W - 14}" y="{H - 9}" text-anchor="end" font-family="{MONO}" font-size="11" '
         f'fill="{TEXT_2}">UTF-8  TypeScript  Nord</text>'
     )
-    return svg(W, H, "".join(body), "Noah Segonds — HR Tech Ops & Automation Ops @ Alan")
+    return svg(W, H, "".join(body), "Noah Segonds — HR Tech & Automation Ops @ Alan")
 
 
 # --------------------------------------------------------------------------- chiffres clés

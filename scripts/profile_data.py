@@ -11,8 +11,8 @@ LINKEDIN = "https://www.linkedin.com/in/noah-segonds/"
 EMAIL = "noah47300@gmail.com"
 
 ROLES = [
-    "HR Tech Ops @ Alan",
-    "Automation Ops @ Alan",
+    "HR Tech & Automation Ops @ Alan",
+    "Intervenant IA @ Eugenia School",
     "Enablement IA",
     "Outils & automatisations",
 ]
@@ -137,7 +137,7 @@ HACKATHONS = [
 
 EXPERIENCES = [
     {
-        "title": "HR Tech Ops & Automation Ops",
+        "title": "HR Tech & Automation Ops",
         "company": "ALAN",
         "type": None,
         "period": "Poste actuel",
@@ -145,6 +145,16 @@ EXPERIENCES = [
         "color": "#8FBCBB",
         "line": "Formation des équipes à l'IA · développement d'outils et d'automatisations avec les équipes support",
         "tags": ["Enablement IA", "Outils internes", "Automatisation"],
+    },
+    {
+        "title": "Intervenant IA, Data & Gestion de projet",
+        "company": "EUGENIA SCHOOL",
+        "type": "Freelance",
+        "period": "En parallèle",
+        "current": True,
+        "color": "#EBCB8B",
+        "line": "60+ étudiants formés : IA générative, projets data, pitch · projets Databricks, dashboards et agents IA",
+        "tags": ["Formation", "IA générative", "Databricks"],
     },
     {
         "title": "Data Analyst — Growth Customer United",

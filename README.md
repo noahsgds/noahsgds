@@ -1,5 +1,5 @@
 <a href="https://www.noahsegonds.fr/">
-  <img src="assets/header.svg" width="100%" alt="Noah Segonds — HR Tech Ops & Automation Ops @ Alan" />
+  <img src="assets/header.svg" width="100%" alt="Noah Segonds — HR Tech & Automation Ops @ Alan" />
 </a>
 
 <p align="center">
@@ -19,7 +19,8 @@
 
 ```ts
 const noah = {
-  role:       "HR Tech Ops & Automation Ops @ ALAN",
+  role:       "HR Tech & Automation Ops @ ALAN",
+  prof:       "Intervenant IA, Data & Gestion de projet @ Eugenia School — 60+ étudiants formés",
   ecole:      "MSc Business Analytics @ Eugenia School · Major de promo 🏆",
   aLaCroisee: ["RH", "tech", "automatisation"],
   mission:    ["Former les équipes à l'IA", "Outiller les équipes support"],
@@ -64,7 +65,7 @@ const noah = {
 
 ## 💼 experience.ts
 
-<img src="assets/experience.svg" width="100%" alt="Alan, Decathlon, Simio, YOC AntiGaspi, Domy, BDE GACORIZON" />
+<img src="assets/experience.svg" width="100%" alt="Alan, Eugenia School, Decathlon, Simio, YOC AntiGaspi, Domy, BDE GACORIZON" />
 
 <a name="skills"></a>
 
